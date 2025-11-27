@@ -1,0 +1,49 @@
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+<body class="body">
+    <div >
+<h1 >About Us</h1>
+
+<p>
+    For over <strong>20 years, <a href="{{url_for('home')}}">Hai Sai Consultancy </a> </strong> has been guiding students toward their
+    dream of studying abroad. We provide expert counselling and complete support for students who
+    wish to pursue higher education in countries such as the 
+    <strong>UK, Australia, Europe, India, and many more destinations</strong>.
+</p>
+
+<div class="cards-container">
+    <div class="card">
+        <h3>Study Abroad Counselling</h3>
+        <p>Personalized guidance to choose the best country, university, and course for your future.</p>
+    </div>
+    <div class="card">
+        <h3>Course & University Selection</h3>
+        <p>We help students select the right courses and universities to maximize their career potential.</p>
+    </div>
+    <div class="card">
+        <h3>Application & Admission Assistance</h3>
+        <p>End-to-end support with documentation, application forms, and admission processes.</p>
+    </div>
+    <div class="card">
+        <h3>Visa Processing Support</h3>
+        <p>Expert help with visa applications to make your journey smooth and stress-free.</p>
+    </div>
+    <div class="card">
+        <h3>Scholarship & Financial Guidance</h3>
+        <p>Assistance in applying for scholarships and managing finances for studying abroad.</p>
+    </div>
+    <div class="card">
+        <h3>Pre-Departure Orientation</h3>
+        <p>Prepare students for life abroad with guidance on culture, travel, and settling in.</p>
+    </div>
+</div>
+
+<p>
+    At  <strong><a href="{{url_for('home')}}">Hai Sai Consultancy </a></strong>, we focus on transparency, genuine guidance, and student success.
+    Our team of experienced counsellors ensures personalized support to help students choose the
+    right path for their academic and career goals.
+</p>
+</div>
+</body>
+
+{% endblock %}
